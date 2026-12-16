@@ -1,0 +1,14 @@
+# Only ship the reviewed files, never generated Herdr files or live settings.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/sidebar.json
+!/settings.example.json
+!/test_count.py
+!/usage-meters/
+/usage-meters/*
+!/usage-meters/main.js
+!/usage-meters/mod.json
+!/usage-meters/count.py
+!/usage-meters/report.py
